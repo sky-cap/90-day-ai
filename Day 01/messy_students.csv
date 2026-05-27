@@ -1,0 +1,9 @@
+name,age,study_hours,quiz_score,passed
+Cody,32,5,88,yes
+Alex,24,2,67,no
+Jamie,,4,75,yes
+Taylor,29,,91,yes
+Morgan,35,1,55,no
+Casey,28,3,,yes
+Riley,31,6,95,yes
+Jordan,22,0,45,no
